@@ -1,0 +1,7 @@
+
+rollout-*.log
+
+.next/
+
+.env*
+*.map
